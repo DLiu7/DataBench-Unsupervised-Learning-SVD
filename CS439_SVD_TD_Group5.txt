@@ -1,0 +1,28 @@
+Libraries Used:
+- pandas
+- numpy
+- os
+- csv
+- scikit-learn (sklearn)
+- matplotlib
+
+Modules Used:
+- sklearn.feature_extraction.text (CountVectorizer)
+- sklearn.preprocessing (normalize)
+- numpy.linalg (svd)
+- sklearn.decomposition (PCA)
+- matplotlib.pyplot
+
+
+Division of Labor:
+
+ 
+Daniel
+- 
+
+
+Milan
+- 
+
+Alban
+- 
