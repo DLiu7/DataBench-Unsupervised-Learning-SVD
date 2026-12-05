@@ -18,7 +18,9 @@ Division of Labor:
 
  
 Daniel
-- 
+- Task 1: Create Term-Document Matrix
+- Task 2: Normalize Matrix
+- Task 3: Generate A Synthetic Document
 
 
 Milan
