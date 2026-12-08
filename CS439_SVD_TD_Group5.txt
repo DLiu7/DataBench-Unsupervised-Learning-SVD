@@ -24,7 +24,9 @@ Daniel
 
 
 Milan
-- 
+- Task 4: Compute Centroid Document
+- Task 5: Compare Synthetic Document to Centroid
+- Task 6: Generate Synthetic Documents
 
 Alban
 - 
